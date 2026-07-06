@@ -7,7 +7,7 @@
 theme[main_bg]="#0F0F0F"
 
 # Main text color
-theme[main_fg]="#4A4E3D"
+theme[main_fg]="#5C624B"
 
 # Title color for boxes
 theme[title]="#3A403B"
